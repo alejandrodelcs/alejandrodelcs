@@ -1,31 +1,41 @@
-```c++
-#include <iostream>
+# Alejandro Del Carpio Sánchez
 
-int main(){
-  std::cout<<""Hi, my name is Alejandro"<<std::endl;
-  return 0;
-}
+**Desarrollo full stack junior · FIUBA · Buenos Aires** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/alejandro-del-carpio-sanchez/)
 
+Estudio Ingeniería en Informática y Licenciatura en Análisis de Sistemas en la UBA. Trabajo en soporte técnico de software odontológico y busco mi primera oportunidad profesional en desarrollo.
 
-```
+## Tres proyectos para conocer mi trabajo
 
+### [Lectura de archivos GNSS](https://github.com/alejandrodelcs/taller-tp) · Rust, WebAssembly y JavaScript
+
+¿Cómo leer datos de navegación por satélite directamente en el navegador? En este proyecto de Taller de Programación, JavaScript recibe el archivo y llama a una función de Rust compilada a WebAssembly. El programa distingue entre los formatos RINEX y SP3 y elige cómo procesar cada uno.
+
+[Interfaz en JavaScript](https://github.com/alejandrodelcs/taller-tp/blob/main/js/main.js) · [Detección del formato en Rust](https://github.com/alejandrodelcs/taller-tp/blob/main/src/parser/mod.rs)
+
+### [AlgoDefense](https://github.com/alejandrodelcs/algo3_tp2) · Java, JavaFX y JUnit
+
+En Algoritmos y Programación III desarrollamos en equipo un juego de defensa de torres. Para ver cómo pasamos de las reglas del juego al código, se puede empezar por las torres y las pruebas que verifican su comportamiento.
+
+[Modelo de las torres](https://github.com/alejandrodelcs/algo3_tp2/tree/master/src/main/java/edu/fiuba/algo3/modelo/Defense) · [Pruebas con JUnit](https://github.com/alejandrodelcs/algo3_tp2/blob/master/src/main/test/edu/fiuba/algo3/entrega_1/TowerTest.java)
+
+### [Memotest](https://github.com/alejandrodelcs/juego_memotest) · Python y Tkinter
+
+Un juego de memoria de escritorio con temporizador y puntaje. Desde un archivo CSV se pueden ajustar la cantidad de fichas y el límite de partidas sin tocar el código.
+
+[Ver el tablero](https://github.com/alejandrodelcs/juego_memotest/blob/master/img_juego.jpg) · [Lógica del juego](https://github.com/alejandrodelcs/juego_memotest/blob/master/memotest.py)
+
+---
 
 <details>
-    <summary><code>Run</code></summary>
-    "Hi, my name is Alejandro"
+<summary>Un saludo en C++</summary>
+
+```cpp
+#include <iostream>
+
+int main() {
+    std::cout << "Hola, soy Alejandro. Gracias por pasar por acá.\n";
+    return 0;
+}
+```
+
 </details>
-
-
-
-<img align="right" alt="GIF" src="https://github.com/alejandrodelcs/alejandrodelcs/blob/main/Rick%26Morty.gif?raw=true" width="400" height="240" />
-
-<h3 align="left">Languages and Tools:</h3>
-
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/180320cffc25f4ed1bbdfd33d4db3a66eeeeb358/topics/cpp/cpp.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/ccc16358ac4530c6a69b1b80c7223cd2744dea83/topics/php/php.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
